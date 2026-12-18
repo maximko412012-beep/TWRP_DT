@@ -9,7 +9,7 @@ on:
       lunch_combo:
         description: "Lunch target (check AndroidProducts.mk)"
         required: true
-        default: "omni_a05m-eng"
+        default: "twrp_a05m-eng"
 
 jobs:
   build:
